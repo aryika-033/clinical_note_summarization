@@ -1,0 +1,13 @@
+# data (never commit patient or licensed data)
+data/
+*.csv
+*.xlsx
+medical_data*
+# trained models and outputs
+ft_*/
+*.safetensors
+*.bin
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
